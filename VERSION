@@ -1,0 +1,7 @@
+1.0.8
+Updated automatically on each release so this repo's default branch always
+has a fresh commit. Needed because GitHub computes a release's created_at
+from its tag's target commit date, not from when the release is published —
+with no new commits, every tag pointed at the same old commit and GitHub's
+/releases/latest (also used by electron-updater) stayed stuck on an old
+version. This file's job is just to give each new tag a newer commit.
